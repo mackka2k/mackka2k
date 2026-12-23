@@ -1,5 +1,3 @@
-# Evaldas Mackonis
-
 Full-stack developer based in Lithuania. I build web, mobile and desktop applications, internal tools and workflow automation.
 
 ## Technologies
